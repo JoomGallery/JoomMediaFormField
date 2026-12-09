@@ -5,4 +5,9 @@ The button opens the JoomGallery image picker. The chosen image's file path (det
 
 Requirements: JoomGallery 4.x with a local filesystem, and image folders reachable from the web.
 
-Build an installable zip: `git archive --format=zip -o plg_system_joommediaformfield.zip HEAD` (or zip the repository contents).
+## Making a release
+1. Write the changes under `Unreleased` in `Changelog.md` (lines starting with `New:`, `Fix:`, `Changed:`, `Removed:`...).
+2. GitHub, Actions, **Release**: run it with a version such as `1.0.0`. It sets the version in the manifest, closes the changelog section, builds `plg_system_joommediaformfield_<version>.zip` and publishes a GitHub release.
+3. Test the zip. Then run **Offer update to existing installs**: it opens a pull request that adds the version to `updates.xml` and `changelog.xml`. Merging it offers the update to every site.
+
+Build a zip locally: `node tools/release.js build` (writes `dist/`).

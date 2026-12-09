@@ -23,6 +23,7 @@
     <language tag="nl-NL">nl-NL/plg_system_joommediaformfield.ini</language>
     <language tag="nl-NL">nl-NL/plg_system_joommediaformfield.sys.ini</language>
   </languages>
+  <changelogurl>https://raw.githubusercontent.com/Tazzios/JoomMediaFormField/main/changelog.xml</changelogurl>
   <updateservers>
     <server type="extension" priority="1" name="JoomGallery Media Form Field">https://raw.githubusercontent.com/Tazzios/JoomMediaFormField/main/updates.xml</server>
   </updateservers>
